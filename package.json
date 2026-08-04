@@ -1,0 +1,20 @@
+{
+  "name": "academy-agent-system",
+  "version": "1.0.0",
+  "description": "Operating company agent system — 16 agents across three layers, with real web search and human-approval gates for action agents.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "check": "node --check src/server.js && node scripts/selfcheck.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "better-sqlite3": "^11.3.0",
+    "express": "^4.21.0",
+    "pg": "^8.13.0"
+  }
+}
